@@ -196,7 +196,7 @@ That's it. No IDE plugins, no Docker, no accounts to create.
 
 ```bash
 # 1. Clone this repo
-git clone https://github.com/cheesecake-mainframe/rust-game.git
+git clone https://github.com/cheesecakeMafia/rust-game.git
 cd rust-game
 
 # 2. Run the setup script
